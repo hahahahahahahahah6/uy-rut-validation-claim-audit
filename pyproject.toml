@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uy-rut-validation-claim-audit"
+version = "0.1.0"
+description = "Audit Uruguay tax number (Registro unico) documentation claims against Python source evidence"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.scripts]
+uy-rut-validation-claim-audit = "uy_rut_validation_claim_audit.audit:main"
+
+[project.urls]
+Homepage = "https://github.com/hahahahahahahahah6/uy-rut-validation-claim-audit"
